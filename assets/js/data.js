@@ -1,12 +1,12 @@
 window.PORTFOLIO = {
   profile: {
     name: { ua: "Олександр Бешун", en: "Oleksandr Beshun" },
-    role: { ua: "Frontend Developer", en: "Frontend Developer" },
+    role: { ua: "Frontend & AI Automation Developer", en: "Frontend & AI Automation Developer" },
     level: { ua: "Junior → Middle", en: "Junior → Middle" },
     location: { ua: "Чернігів · Remote", en: "Chernihiv · Remote" },
     status: {
-      ua: "Open to work · Junior/Middle Frontend · remote або Чернігів",
-      en: "Open to work · Junior/Middle Frontend · remote or Chernihiv"
+      ua: "Open to work · AI-розробка / автоматизація · Frontend · remote",
+      en: "Open to work · AI development / automation · Frontend · remote"
     },
     email: "Q42fmr@gmail.com",
     phone: "+380633758707",
@@ -18,13 +18,13 @@ window.PORTFOLIO = {
     timeZone: "Europe/Kyiv",
     nowLabel: { ua: "09.2025 — 11.2026 · 1 рік 3 міс", en: "09.2025 — 11.2026 · 1 yr 3 mos" },
     summary: {
-      ua: "Рік у продуктовій веб-студії Bypass: збирав сайти та лендінги з нуля за макетами, вносив правки й редизайни в чужий код, лагодив верстку, форми та скрипти. Тримав якість: ручне QA за чеклістами і авто-QA на Playwright для регресій, Python-скрипти для масових правок десятків сторінок. Щодня — Claude Code, Cursor та агентні воркфлоу: спека → план → реалізація → перевірка.",
-      en: "A year at Bypass, a product web studio: built sites and landing pages from scratch to the mockup, shipped edits and redesigns in other people's code, fixed layouts, forms and scripts. Kept quality up: manual QA by checklists plus Playwright auto-QA for regressions, and Python scripts for bulk edits across dozens of pages. Daily tools: Claude Code, Cursor and agentic workflows — spec → plan → implement → verify."
+      ua: "Будую AI-інтеграції та автоматизації, які прибирають ручну рутину. У студії Bypass зробив qa_lab — внутрішню платформу, де AI-міст на Claude API розбирає скарги, а скрипти перевіряють і виправляють сотні сайтів через GitLab, ClickUp і Telegram API (Docker, Linux). Anthropic API у Vue-застосунку через серверлес-проксі. Плюс фронтенд: сайти з нуля, редизайни, auto-QA на Playwright. Щодня — Claude Code і Cursor.",
+      en: "I build AI integrations and automations that remove manual routine. At the Bypass studio I built qa_lab, an internal platform where an AI bridge (rules + Claude API) triages complaints and scripts check and fix hundreds of sites through the GitLab, ClickUp, Slack and Telegram APIs; it runs in Docker on Linux. I integrated the Anthropic API into a Vue app through a serverless proxy. Alongside — front end: sites from scratch, redesigns, Playwright auto-QA. Daily tools: Claude Code, Cursor and agentic workflows — spec → plan → implement → verify."
     },
-    nowChips: ["Claude Code", "Playwright", "Python", "Vue", "Vite", "Tailwind", "Git"],
+    nowChips: ["Claude API", "Claude Code", "Python", "FastAPI", "Docker", "Playwright", "Vue", "Git"],
     marquee: {
-      ua: ["Сайти з нуля", "Редизайни та фікси", "Auto-QA (Playwright)", "Python-скрипти", "Claude Code workflows", "Vue 3"],
-      en: ["Sites from scratch", "Redesigns & fixes", "Auto-QA (Playwright)", "Python scripts", "Claude Code workflows", "Vue 3"]
+      ua: ["AI-інтеграції (Claude API)", "Автоматизація через API", "Боти та внутрішні інструменти", "Auto-QA (Playwright)", "Claude Code workflows", "Сайти з нуля"],
+      en: ["AI integrations (Claude API)", "Automation via APIs", "Bots & internal tools", "Auto-QA (Playwright)", "Claude Code workflows", "Sites from scratch"]
     }
   },
 

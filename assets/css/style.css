@@ -404,7 +404,7 @@ body.has-gsap .marquee--a .marquee__track, body.has-gsap .marquee--b .marquee__t
 /* ===== Print (CV) ===== */
 .cv-print { display: none; }
 @media print {
-  body { background: #fff; color: #000; font-size: 10.5pt; line-height: 1.3; }
+  body { background: #fff; color: #000; font-size: 10.2pt; line-height: 1.28; }
   .topbar, .player, .scene, .skip { display: none !important; }
   .cv-print { display: block; font-family: var(--font-body); }
   .cv-print h1 { font: 900 22pt / 1.1 var(--font-display); margin: 0; }
