@@ -761,6 +761,32 @@ window.PORTFOLIO = {
       githubUrl: "https://github.com/Q42fmr/Portfolio",
       images: true
     },
+    {
+      id: "n8n-video-script",
+      kind: "project",
+      category: "ai",
+      position: null,
+      from: "2026-12",
+      to: "2026-12",
+      nda: false,
+      title: { ua: "n8n · AI-сценарії для коротких відео", en: "n8n · AI scripts for short videos" },
+      tagline: {
+        ua: "Вебхук → Claude API → JSON → Telegram",
+        en: "Webhook → Claude API → JSON → Telegram"
+      },
+      what: {
+        ua: "Workflow в n8n: вебхук приймає тему, Claude API пише сценарій Reels/Shorts у заданій JSON-схемі (хук, сцени з візуалом і текстом озвучення, CTA, хештеги), Code-ноди валідують вхід і розбирають відповідь моделі, IF-гілка шле сценарій у Telegram, Respond повертає JSON. Запуск у Docker; логіка Code-нод покрита тестами на node:test.",
+        en: "An n8n workflow: a webhook takes a topic, the Claude API writes a Reels/Shorts script in a fixed JSON schema (hook, scenes with visuals and voice-over text, CTA, hashtags), Code nodes validate the input and parse the model's answer, an IF branch sends the script to Telegram, Respond returns the JSON. Runs in Docker; the Code-node logic is covered by node:test tests."
+      },
+      result: {
+        ua: "Перший no-code/low-code workflow: AI-генерація контенту, структурований вивід і інтеграція з месенджером без власного бекенда.",
+        en: "My first no-code/low-code workflow: AI content generation, structured output and a messenger integration without a custom back end."
+      },
+      tags: ["n8n", "Claude API", "Webhooks", "Telegram Bot API", "JSON", "Docker"],
+      siteUrl: null,
+      githubUrl: null,
+      images: false
+    },
   ],
 
   stack: [
